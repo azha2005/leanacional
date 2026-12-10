@@ -1,0 +1,32 @@
+LEANacional
+Copyright 2026 LEANacional
+
+Este producto incluye software y pruebas formales bajo la Licencia Apache 2.0.
+Ver LICENSE.
+
+-------------------------------------------------------------------------------
+Texto constitucional
+-------------------------------------------------------------------------------
+
+El texto de la Constitución de la Nación Argentina es el de la Ley 24.430
+(texto oficial, sancionada el 15 de diciembre de 1994), tomado de InfoLEG,
+Ministerio de Justicia de la Nación:
+
+  https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm
+
+LEANacional no reclama derechos sobre el texto oficial y no es una publicación
+oficial del Estado argentino.
+
+-------------------------------------------------------------------------------
+Atribución del código
+-------------------------------------------------------------------------------
+
+LEANacional/Kernel/*, LEANacional/Lang/*, LEANacional/Tests/Mutation.lean y tools/audit.sh
+son copias adaptadas de chiLEAN (LeanCarta), https://github.com/maria-rcks/chiLEAN,
+Licencia Apache 2.0. Cambios: nombres de módulo, fechas y tipos de fuente
+argentinos en History.lean, la regla del art. 30 en Lint.lean (en lugar del
+art. 127 chileno), avisos agrupados en #lint y los números de la prueba de
+mutaciones. El aviso original de chiLEAN está en docs/NOTICE_chiLEAN.
+
+chiLEAN, a su vez, sigue el diseño de Leanvidhan,
+https://github.com/Kuberwastaken/leanvidhan, Licencia Apache 2.0.

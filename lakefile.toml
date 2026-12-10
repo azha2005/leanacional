@@ -1,0 +1,5 @@
+name = "LEANacional"
+defaultTargets = ["LEANacional"]
+
+[[lean_lib]]
+name = "LEANacional"

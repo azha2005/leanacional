@@ -1,0 +1,13 @@
+{
+ "sources": {
+  "infoleg_24430": {
+   "fetched": "2026-12-10",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "file": "infoleg_24430.html",
+   "what": "Ley 24.430 (texto oficial de la Constitución Nacional, sancionada 15-dic-1994, promulgada 3-ene-1995), versión de InfoLEG (Ministerio de Justicia).",
+   "encoding": "cp1252",
+   "bytes": 103438,
+   "sha256": "b9d72e39fce3248bb5d098db54e98dc46be738b7464ab2752c02908f0a577fd8"
+  }
+ }
+}
