@@ -43,11 +43,22 @@ texto; «bajado» = está en disco con su hash; «leído» = transcripto y cotej
   ortografía moderna y con errores de edición (en 1860, «partes, .» donde se
   quitó la cláusula de los diez años; en 1957, «formando» por «formado»).
 
+## Archivos de la Cámara de Diputados
+
+`tools/bajar_hcdn.ps1` baja o junta los documentos de la reforma de 1994 y los
+debates de las Convenciones (1853, 1860, 1865-66, 1898, 1949, 1957 y el zip de
+1994) en `fuentes/locales/hcdn/` (no van al repo) y escribe sus SHA-256 en
+`docs/fuentes_hcdn.csv`. El sitio corta las descargas automáticas: el script lo
+intenta sin disfrazarse y, si no puede, abre el enlace en el navegador para
+guardarlo a mano y lo levanta de Descargas en la corrida siguiente.
+
+La Cámara sirve el mismo PDF para «Texto de la Constitución Nacional de 1994» y
+para «Esquema general de la Reforma constitucional» (mismo hash), y las etiquetas
+de las dos leyes están cruzadas en su página (el enlace «Ley 24.309» apunta a
+`Ley_n24430.pdf` y al revés): hay que mirar el contenido de cada uno.
+
 ## Pendiente
 
-- Los seis PDF de la HCDN (Boletín 27.959, textos de 1853 y 1860-1955, texto de
-  1994, Leyes 24.309 y 24.430): el sitio corta las descargas automáticas; van a
-  `fuentes/locales/hcdn/` cuando se bajen a mano.
 - El número de *El Nacional Argentino* que publica la Constitución de 1853.
 - El Registro Nacional del primer semestre de 1898 y el Boletín Oficial de 1957
   con la reforma.
