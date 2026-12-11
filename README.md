@@ -91,7 +91,7 @@ bash tools/audit.sh
 - **Fase 1**: el texto vigente desde la reforma de 1994. Cada disposición
   nace el 24-ago-1994 (vigencia de la reforma) con la redacción del texto
   oficial de enero de 1995; el párrafo del art. 77, el 10-ene-1995.
-- **Fase 2 (en curso, rama `fase2`)**: la historia desde 1853, cotejada en las
+- **Fase 2 (en curso)**: la historia desde 1853, cotejada en las
   imágenes de los originales. Ya está el piloto: el preámbulo, los arts. 1 a 35 y
   el 14 bis nacen en 1853, 1860 o 1957 y llevan 35 cambios fechados (Códice de
   1860, texto concordado de 1860, reforma de 1866 y la diferencia del art. 34 en
