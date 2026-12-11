@@ -1,0 +1,234 @@
+{
+ "nota": "Reformas de la Primera Parte (preámbulo, arts. 1 a 35 y 14 bis) desde 1853. Cada edición cambia `viejo` por `nuevo` justo después de la única aparición de `antes` en el texto de ese momento. Ortografía y puntuación de hoy (como chiLEAN); lo que solo existió antes va con la grafía moderna de Wikisource 1853. Las ediciones «Confederación» → «Nación» y la supresión de «confederada(s)» del texto concordado las agrega tools/historia.py (regla CONCORDANCIA) y quedan listadas en data/historia/primera_parte_generado.json.",
+ "instrumentos": {
+  "codice1860": {
+   "fuente": "convencion 1860",
+   "dia": 18600923,
+   "titulo": "Códice de las reformas hechas por la Convención Nacional ad hoc, Santa Fe, 23 de septiembre de 1860",
+   "testigo": "Registro Nacional 1857-1869, n.º 5208, p. 333-334 (Internet Archive registronacional1857arge, hojas 389-390)"
+  },
+  "concordancia1860": {
+   "fuente": "convencion 1860",
+   "dia": 18600925,
+   "titulo": "Texto reformado y concordado por la Convención Nacional ad hoc, Santa Fe, 25 de septiembre de 1860",
+   "testigo": "Registro Nacional 1857-1869, n.º 5209, p. 334 y ss. (con erratas propias: ver docs/HISTORIA.md); Imprenta del Congreso 1992"
+  },
+  "reforma1866": {
+   "fuente": "convencion 1866",
+   "dia": 18660912,
+   "titulo": "Reforma al art. 4 por la Convención ad hoc, Santa Fe, 12 de septiembre de 1866",
+   "testigo": "Registro Nacional 1857-1869, n.º 6680"
+  },
+  "reforma1957": {
+   "fuente": "convencion 1957",
+   "dia": 19571024,
+   "titulo": "Convención Nacional Constituyente, sesión del 24 de octubre de 1957 (fecha por cotejar con fuente primaria)",
+   "testigo": "Imprenta del Congreso 1992, nota al art. 14 bis; Wikisource"
+  },
+  "bo1994": {
+   "fuente": "print",
+   "dia": 19940823,
+   "titulo": "Boletín Oficial N.º 27.959, suplemento del 23 de agosto de 1994 (publicación oficial de la reforma)",
+   "testigo": "Boletín Oficial N.º 27.959, p. 2 (imagen); la Ley 24.430 (10-ene-1995) repite «encuentren»; el texto digital de la HCDN fechado «22 de agosto de 1994» dice «encuentre»"
+  }
+ },
+ "creados": {
+  "32": {
+   "inst": "codice1860",
+   "sec": "reforma 10ª"
+  },
+  "33": {
+   "inst": "codice1860",
+   "sec": "reforma 10ª"
+  },
+  "34": {
+   "inst": "codice1860",
+   "sec": "reforma 10ª"
+  },
+  "35": {
+   "inst": "codice1860",
+   "sec": "reforma 10ª"
+  },
+  "14bis": {
+   "inst": "reforma1957",
+   "sec": "artículo nuevo a continuación del 14"
+  }
+ },
+ "ediciones": [
+  {
+   "art": "3",
+   "inst": "codice1860",
+   "sec": "reforma 1ª",
+   "antes": "residen en la ciudad ",
+   "viejo": "de Buenos Aires, que se declara Capital de la Confederación por una ley especial.",
+   "nuevo": "que se declare Capital de la República por una ley especial del Congreso, previa cesión hecha por una o más legislaturas provinciales, del territorio que haya de federalizarse."
+  },
+  {
+   "art": "4",
+   "inst": "codice1860",
+   "sec": "reforma 2ª",
+   "antes": "importación y exportación",
+   "viejo": " de las Aduanas;",
+   "nuevo": ", hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 64,"
+  },
+  {
+   "art": "4",
+   "inst": "concordancia1860",
+   "sec": "numeración",
+   "antes": "inciso 1º del artículo ",
+   "viejo": "64",
+   "nuevo": "67"
+  },
+  {
+   "art": "4",
+   "inst": "reforma1866",
+   "sec": "primero",
+   "antes": "importación y exportación",
+   "viejo": ", hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 67,",
+   "nuevo": ","
+  },
+  {
+   "art": "5",
+   "inst": "codice1860",
+   "sec": "reforma 3ª",
+   "antes": "y la educación primaria",
+   "viejo": " gratuita. Las constituciones provinciales serán revisadas por el Congreso antes de su promulgación.",
+   "nuevo": "."
+  },
+  {
+   "art": "6",
+   "inst": "codice1860",
+   "sec": "reforma 4ª",
+   "antes": "El Gobierno federal interviene ",
+   "viejo": "con requisición de las Legislaturas o gobernadores provinciales, o sin ella, en el territorio de cualquiera de las provincias, al solo efecto de restablecer el orden público perturbado por la sedición, o de atender a la seguridad nacional amenazada por un ataque o peligro exterior.",
+   "nuevo": "en el territorio de las provincias para garantir la forma republicana de gobierno, o repeler invasiones exteriores, y a requisición de sus autoridades constituidas para sostenerlas o restablecerlas, si hubiesen sido depuestas por la sedición, o por invasión de otra provincia."
+  },
+  {
+   "art": "12",
+   "inst": "codice1860",
+   "sec": "reforma 5ª",
+   "antes": "por causa de tránsito",
+   "viejo": ".",
+   "nuevo": ", sin que en ningún caso puedan concederse preferencias a un puerto respecto de otro, por medio de leyes o reglamentos de comercio."
+  },
+  {
+   "art": "15",
+   "inst": "codice1860",
+   "sec": "reforma 6ª",
+   "antes": "funcionario que lo autorice",
+   "viejo": ".",
+   "nuevo": ". Y los esclavos que de cualquier modo se introduzcan quedan libres por el solo hecho de pisar el territorio de la República."
+  },
+  {
+   "art": "18",
+   "inst": "codice1860",
+   "sec": "reforma 7ª",
+   "antes": "toda especie de tormento",
+   "viejo": ", los azotes y las ejecuciones a lanza o cuchillo.",
+   "nuevo": " y los azotes."
+  },
+  {
+   "art": "30",
+   "inst": "codice1860",
+   "sec": "reforma 8ª",
+   "antes": "en cualquiera de sus partes",
+   "viejo": ", pasados diez años desde el día en que la juren los Pueblos.",
+   "nuevo": "."
+  },
+  {
+   "art": "31",
+   "inst": "codice1860",
+   "sec": "reforma 9ª",
+   "antes": "o constituciones provinciales",
+   "viejo": ".",
+   "nuevo": ", salvo para la provincia de Buenos Aires, los tratados ratificados después del Pacto de 11 de noviembre de 1859."
+  },
+  {
+   "art": "34",
+   "inst": "bo1994",
+   "sec": "sin norma que lo explique: el art. 34 no estaba habilitado (Ley 24.309, art. 7)",
+   "antes": "en que accidentalmente se ",
+   "viejo": "encuentre",
+   "nuevo": "encuentren",
+   "testigos": "1860: Códice (Registro n.º 5208; edición oficial de 1898) y texto concordado (Registro n.º 5209; 1898; Imprenta del Congreso 1992) «encuentre»; 1994: Boletín Oficial 27.959 y Ley 24.430 «encuentren»"
+  },
+  {
+   "art": "16",
+   "inst": "concordancia1860",
+   "sec": "texto concordado (ninguna reforma del Códice toca el art. 16)",
+   "antes": "sin otra ",
+   "viejo": "consideración",
+   "nuevo": "condición",
+   "testigos": "1853: manuscrito (HCDN, Textos 1853, p. 4; Ravignani VI-2, p. 797) y transcripción de Ravignani (p. 798) «consideracion»; 1860: Registro Nacional n.º 5209 «condicion»"
+  },
+  {
+   "art": "18",
+   "inst": "concordancia1860",
+   "sec": "texto concordado (concordancia tras la reforma 7ª; el Códice no lo menciona)",
+   "antes": "Quedan ",
+   "viejo": "abolidas",
+   "nuevo": "abolidos",
+   "testigos": "1853: manuscrito (HCDN, Textos 1853, p. 4; Ravignani VI-2, p. 797) y transcripción de Ravignani (p. 798) «abolidas»; 1860: Registro Nacional n.º 5209 «abolidos»"
+  },
+  {
+   "art": "33",
+   "inst": "concordancia1860",
+   "sec": "texto concordado",
+   "antes": "no serán ",
+   "viejo": "entendidas",
+   "nuevo": "entendidos",
+   "testigos": "Códice: Registro Nacional n.º 5208 y edición oficial de 1898 (p. 626) «entendidas»; texto concordado: Registro n.º 5209 (p. 336), edición de 1898 (p. 632) e Imprenta del Congreso 1992 «entendidos»"
+  }
+ ],
+ "testigos_resueltos": [
+  {
+   "art": "4",
+   "testigo": "Wikisource 1853",
+   "dice": "urgencia",
+   "original": "urgencias",
+   "imagen": "manuscrito (HCDN, Textos 1853, p. 2); igual el Registro n.º 5209 y la edición de 1898"
+  },
+  {
+   "art": "17",
+   "testigo": "Wikisource 1853",
+   "dice": "4",
+   "original": "4º",
+   "imagen": "tipografía"
+  },
+  {
+   "art": "18",
+   "testigo": "Wikisource 1853",
+   "dice": "abolidos",
+   "original": "abolidas",
+   "imagen": "manuscrito (HCDN p. 4; Ravignani VI-2 p. 797) y transcripción de Ravignani p. 798"
+  },
+  {
+   "art": "34",
+   "testigo": "Wikisource 1860",
+   "dice": "del",
+   "original": "el",
+   "imagen": "Códice (Registro n.º 5208, p. 333; edición de 1898) y texto concordado (Registro p. 336; 1898 p. 632)"
+  },
+  {
+   "art": "33",
+   "testigo": "Wikisource 1860 (texto concordado)",
+   "dice": "entendidos",
+   "original": "entendidas",
+   "imagen": "esperado: lo creado se coteja con el Códice («entendidas», Registro n.º 5208 y edición de 1898) y el testigo trae el texto concordado"
+  }
+ ],
+ "dudas": [
+  {
+   "art": "29",
+   "nota": "Las dos ediciones del siglo XIX del texto de 1860 (Registro n.º 5209, p. 336; edición oficial de 1898, p. 632) dicen «el honor ó la fortuna»; el manuscrito de 1853, la Imprenta del Congreso 1992 («confrontada con los documentos originales») y hoy dicen «las fortunas». Se toma como errata de imprenta compartida; falta el original de 1860."
+  },
+  {
+   "art": "34",
+   "nota": "No consta quién cambió «encuentre» por «encuentren»: no está el texto sancionado por la Convención (diario de sesiones de 1994 sin bajar). Se registra como diferencia de edición del Boletín Oficial, repetida por la Ley 24.430."
+  },
+  {
+   "art": "14bis",
+   "nota": "Fecha de sanción 24-oct-1957 tomada de Wikisource; falta fuente primaria (debates de 1957 y Boletín Oficial)."
+  }
+ ]
+}

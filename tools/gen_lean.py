@@ -6,6 +6,11 @@ vigencia). Única excepción documentada: el segundo párrafo del art. 77, que l
 Ley 24.430 (art. 2) declara incluido como «Artículo 77, segunda parte»,
 aprobado en la sesión del 1 de agosto de 1994: entra como un cambio propio
 con fecha del Boletín Oficial de esa ley.
+
+Fase 2 (piloto): las disposiciones que tienen historia en
+data/historia/primera_parte_generado.json (preámbulo, arts. 1-35 y 14 bis,
+salida de tools/historia.py) nacen el día de su sanción (1853, 1860 o 1957) y
+llevan cada reforma como un cambio fechado con su instrumento.
 """
 
 from __future__ import annotations
@@ -55,7 +60,29 @@ def ident(pid: str) -> str:
     return "a" + pid
 
 
+HISTORIA = DATA / "historia" / "primera_parte_generado.json"
+
+
+def fuente_lean(f: str) -> str:
+    if f == "print":
+        return ".print"
+    tipo, anio = f.split()
+    return f".{tipo} {anio}"
+
+
+def edits_hist(h: dict) -> list[str]:
+    c = h["creado"]
+    out = [f"    ⟨{fuente_lean(c['fuente'])}, {lean_str(c['sec'])}, {c['dia']}, .create law!{lean_str(c['texto'])}⟩"]
+    for e in h["ediciones"]:
+        out.append(f"    ⟨{fuente_lean(e['fuente'])}, {lean_str(e['sec'])}, {e['dia']}, "
+                   f".splice {e['pos']} law!{lean_str(e['viejo'])} law!{lean_str(e['nuevo'])}⟩")
+    return out
+
+
 def edits_for(p: dict) -> list[str]:
+    hist = json.loads(HISTORIA.read_text(encoding="utf-8")) if HISTORIA.exists() else {}
+    if p["id"] in hist:
+        return edits_hist(hist[p["id"]])
     text = p["text"]
     if p["id"] == "77":
         first, second = text.split("\n", 1)

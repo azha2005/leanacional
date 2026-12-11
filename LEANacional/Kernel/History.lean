@@ -9,11 +9,12 @@ exactos y su texto vigente (`today`, o `none` si fue derogada).
 `Article.ok` reproduce cada cambio en el núcleo de Lean y comprueba que la
 secuencia lleva byte a byte al texto oficial vigente (Ley 24.430, InfoLEG).
 
-Fase 1: el modelo empieza con la reforma de 1994. Cada disposición nace con un
-`create` el día en que la reforma entró en vigencia; antes de ese día no hay
-texto (`on d = none`). La redacción es la del texto oficial de enero de 1995
-(Ley 24.430), fechada el 24-ago-1994: lo que se haya corregido entre una fecha
-y otra no está modelado. La historia 1853-1994 es la fase 2.
+Fase 1: cada disposición nace con un `create` el día en que la reforma de 1994
+entró en vigencia, con la redacción del texto oficial de enero de 1995 (Ley 24.430).
+Fase 2 (piloto): el preámbulo, los arts. 1 a 35 y el 14 bis nacen el día de su
+sanción (1853, 1860 o 1957) y llevan cada reforma como un cambio fechado; ver
+`docs/HISTORIA.md`. Las fechas son las de sanción; el texto de cada época va en
+la ortografía y la puntuación de hoy. Antes de nacer no hay texto (`on d = none`).
 
 Los días son naturales `aaaammdd`.
 -/

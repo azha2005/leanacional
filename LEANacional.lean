@@ -7,6 +7,7 @@ import LEANacional.Lang.Bill
 import LEANacional.Lang.Test
 import LEANacional.Lang.Statute
 import LEANacional.Const
+import LEANacional.Historia
 import LEANacional.Lang.Lint
 import LEANacional.Findings
 import LEANacional.Cases.Diputados

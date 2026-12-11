@@ -8,3 +8,5 @@ import LEANacional
 #print axioms Carta.Cases.Quorum.laxa_lt_estricta
 #print axioms Carta.Cases.TextoMuerto.menos_de_un_decimo
 #print axioms Carta.Tests.none_survive
+#print axioms Carta.a34_encuentren
+#print axioms Carta.despues_de_1860
