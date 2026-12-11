@@ -21,11 +21,14 @@ La regla del texto concordado de 1860 («Confederación» → «Nación» y la s
 se miró en el manuscrito. El resto de las reformas está escrito a mano.
 
 El cotejo automático compara cada versión vieja con Wikisource sin mayúsculas, tildes
-ni puntuación. Las diferencias que quedan se resolvieron mirando las imágenes. Las que
+ni puntuación. Como Wikisource tiende a normalizar hacia el texto moderno, el de 1853
+se cotejó además letra por letra (`tools/cotejo_ocr.py`, con las grafías de
+`data/ortografia.json`) contra el OCR de la transcripción diplomática de Ravignani
+(p. 794-802), y cada tramo distinto se miró en la imagen. Las diferencias que quedan se resolvieron mirando las imágenes. Las que
 eran errores del testigo están en `testigos_resueltos`, las que siguen abiertas en
 `dudas`. Hoy el script da 0 diferencias abiertas.
 
-`tools/gen_lean.py` pasa todo a Lean: 37 altas y 33 cambios fechados. `Historia.lean`
+`tools/gen_lean.py` pasa todo a Lean: 37 altas y 35 cambios fechados. `Historia.lean`
 tiene los teoremas sobre las palabras de cada fecha.
 
 ## Testigos, leídos en imagen
@@ -49,16 +52,25 @@ cambiado con un solo testigo.
   condiciones ... garantiza» en el art. 5 (manuscrito, 1898 y hoy: «Bajo de estas ...
   garante») y «que ponga en peligro» en el 23. Su copia del Códice omite la «y» del
   art. 33.
-- **Edición de 1898.** Imprime «según lo establece» en el art. 1 y «reos retenidos» en
-  el 18.
+- **Edición de 1898.** Imprime «según lo establece» en el art. 1, «reos retenidos» en
+  el 18 y «en que obtenga su carta» en el 21.
+- **Transcripción de Ravignani.** «el Congreso y General, delos empréstitos» (art. 4;
+  el manuscrito dice «Congreso General, y de los») y «establecido» (art. 27; en el
+  manuscrito se lee «establecidos»).
 - **Wikisource.** Errores de transcripción: «urgencia» (art. 4 de 1853), «abolidos»
   (art. 18 de 1853), «ni del servicio» (art. 34 de 1860), «según lo establece»,
-  «formando» y «condición» por «consideración» en distintas versiones.
+  «ella» por «ellas» (art. 31 de 1853), y «según lo establece», «formando» y
+  «consideración» (que en 1860 ya era «condición») en sus versiones de 1860 y 1957.
 
 ## Lo que salió
 
-**Tres cambios de 1860 que no pide ninguna reforma del Códice.** Los trae el texto
+**Cinco cambios de 1860 que no pide ninguna reforma del Códice.** Los trae el texto
 concordado y lo confirman las dos impresiones de 1860 y la edición de 1992:
+
+- Art. 4: el Códice agrega «hasta 1866»; el texto concordado dice «hasta mil ochocientos
+  sesenta y seis» (y la reforma de 1866, al suprimirlo, lo vuelve a citar con cifras).
+- Art. 31: «obligadas a conformarse a *ellas*» (manuscrito de 1853 y transcripción de
+  Ravignani) pasa a «a *ella*».
 
 - Art. 16: «sin otra *consideración* que la idoneidad» (1853) pasa a «sin otra
   *condición*». El Códice no menciona el art. 16.
@@ -89,14 +101,16 @@ encuentren» en el Boletín Oficial del 23-ago-1994, y la Ley 24.430 lo repite. 
 Ley 24.309 (art. 7) dice que la Convención «no podrá introducir modificación alguna» a
 las Declaraciones, Derechos y Garantías, y el art. 6 declara nulas las modificaciones
 fuera de lo habilitado. Es el único cambio de palabras de 1994 en los arts. 1 a 35
-(barrido de `tools/silenciosos.py` contra dos testigos de 1957, confirmado en imagen).
+(barrido de `tools/silenciosos.py` contra dos testigos de 1957, y lectura en imagen del
+Boletín de 1994).
 No hay a mano el texto sancionado por la Convención, así que no consta quién lo cambió.
 Se registra como diferencia de edición (`Source.print`) del 23-ago-1994. El texto
 digital que la HCDN publica fechado «22 de agosto de 1994» dice «encuentre».
 
-**1994: una errata del Boletín que la Ley 24.430 corrigió.** El art. 31 del suplemento
-dice «obligadas a conformarse a ellas». La Ley 24.430 y todos los textos anteriores
-dicen «a ella». Va como `statute` en `Historia.lean`, no como cambio del texto legal.
+**1994: el Boletín vuelve al «ellas» de 1853.** El art. 31 del suplemento dice
+«obligadas a conformarse a ellas», como el manuscrito de 1853. El texto concordado de
+1860, la edición de 1992 y la Ley 24.430 dicen «a ella». Va como `statute` en
+`Historia.lean`, no como cambio del texto legal.
 
 **Tipografía, sin modelar.** El preámbulo de 1853 y 1860 dice «esta Constitución para
 la Confederación/Nación». La coma de hoy («Constitución, para») ya está en la edición
@@ -105,6 +119,21 @@ extraordinarias», «la suma del poder público», «sumisiones o supremacías»
 subrayados del manuscrito de 1853. El Boletín de 1994 pone además cursivas sin motivo
 en partes de los arts. 20 y 31.
 
+## Qué se leyó en imagen y qué no
+
+- 1853: el manuscrito entero para el preámbulo y los arts. 1-31 (HCDN, con la ampliación
+  de Ravignani donde hizo falta), más el OCR de la transcripción de Ravignani contra el
+  texto proyectado.
+- 1860, Códice: en imagen las reformas 1ª a 10ª en el Registro Nacional, y la 5ª a 12ª y
+  la 10ª completa en la edición de 1898.
+- 1860, texto concordado: la edición de 1898 entera para el preámbulo y los arts. 1-35.
+  En el Registro Nacional, en imagen los arts. 4-8 (p. 335) y 20-35 (p. 336); los arts.
+  9-19 solo por OCR.
+- 1866: la reforma entera (Registro Nacional, n.º 6680).
+- 1957: solo el OCR de la edición de 1992 y Wikisource. El 14 bis no se vio en una imagen
+  de 1957.
+- 1994: el Boletín Oficial en imagen para el preámbulo, los arts. 1-35 y el 14 bis.
+
 ## Dudas abiertas
 
 - Art. 29: las dos impresiones del siglo XIX del texto de 1860 dicen «el honor ó la
@@ -112,8 +141,11 @@ en partes de los arts. 20 y 31.
   toma como errata compartida y no se modela. Falta el original de 1860.
 - Art. 34: quién introdujo «encuentren» (Convención o imprenta). Faltan los diarios de
   sesiones de 1994 (el zip de la HCDN da 404).
-- Art. 14 bis: la fecha (24-oct-1957) sale de Wikisource. Faltan los debates de 1957
-  (el PDF de la HCDN da 404) y el número del Boletín Oficial.
+- Art. 14 bis: la fecha (24-oct-1957) sale de Wikisource y el texto no se vio en una
+  imagen de 1957. Faltan los debates de 1957 (el PDF de la HCDN da 404) y el número del
+  Boletín Oficial.
+- Art. 27: Ravignani transcribe «establecido»; en el manuscrito leo «establecidos», como
+  las impresiones de 1860 y hoy. No se modela cambio.
 
 ## Fuera del piloto, ya visto
 

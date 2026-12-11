@@ -13,8 +13,10 @@ Fase 1: cada disposición nace con un `create` el día en que la reforma de 1994
 entró en vigencia, con la redacción del texto oficial de enero de 1995 (Ley 24.430).
 Fase 2 (piloto): el preámbulo, los arts. 1 a 35 y el 14 bis nacen el día de su
 sanción (1853, 1860 o 1957) y llevan cada reforma como un cambio fechado; ver
-`docs/HISTORIA.md`. Las fechas son las de sanción; el texto de cada época va en
-la ortografía y la puntuación de hoy. Antes de nacer no hay texto (`on d = none`).
+`docs/HISTORIA.md`. Las fechas son las de sanción, salvo lo creado en 1994 (vigencia,
+24-ago-1994), el párrafo del art. 77 (Ley 24.430, 10-ene-1995) y la diferencia del
+art. 34 (Boletín Oficial, 23-ago-1994). El texto de cada época va en la ortografía
+y la puntuación de hoy. Antes de nacer no hay texto (`on d = none`).
 
 Los días son naturales `aaaammdd`.
 -/

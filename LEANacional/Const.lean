@@ -7,7 +7,7 @@ import LEANacional.Const.Transitorias
 /-!
 # Constitución de la Nación Argentina (texto vigente)
 
-148 disposiciones (182 cambios fechados). Generado por `tools/gen_lean.py`.
+148 disposiciones (184 cambios fechados). Generado por `tools/gen_lean.py`.
 -/
 
 namespace Carta

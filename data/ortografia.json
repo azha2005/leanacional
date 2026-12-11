@@ -1,0 +1,12 @@
+{
+  "nota": "Grafías de época que el cotejo pliega (tools/cotejo_ocr.py), sobre texto ya en minúsculas, sin tildes ni espacios. Solo letras: nunca palabras con significado distinto (Confederación/Nación no se pliega). Reemplazos en orden; los dos lados se pliegan igual.",
+  "letras": [
+    ["x", "s"],
+    ["j", "g"],
+    ["y", "i"],
+    ["z", "c"],
+    ["ñ", "n"],
+    ["h", ""]
+  ],
+  "grafias": {}
+}

@@ -146,19 +146,22 @@ legal.
 
 ## Fase 2: la historia de la Primera Parte
 
-Detalle, testigos e imágenes en `docs/HISTORIA.md`. Lo que Lean comprueba está en
-`LEANacional/Historia.lean`.
+Detalle, testigos e imágenes en `docs/HISTORIA.md`. «Lean» quiere decir que Lean
+comprueba las palabras en cada fecha del modelo (`LEANacional/Historia.lean`); que el
+modelo siga a las fuentes lo respalda el cotejo en imagen, no la prueba.
 
-- **Art. 34 (Lean):** «se encuentre» desde 1860 pasa a «se encuentren» en el Boletín
-  Oficial del 23-ago-1994 y en la Ley 24.430, aunque la Ley 24.309 (art. 7, cargado
-  como `statute`) prohibía «modificación alguna» en las Declaraciones, Derechos y
-  Garantías. Es el único cambio de palabras de 1994 en los arts. 1 a 35.
-- **Art. 31 (Lean):** el Boletín Oficial de 1994 imprime «conformarse a ellas»; la
-  Ley 24.430 dice «a ella», como todos los textos desde 1853.
-- **Arts. 16, 18 y 33 (Lean):** el texto concordado de 1860 cambia «consideración» por
-  «condición», «abolidas» por «abolidos» y «entendidas» por «entendidos», cambios que
-  no pide ninguna de las 22 reformas del Códice.
-- **Art. 30 (Lean):** la reforma de 1860 se hizo mientras regía la cláusula de 1853 que
-  la impedía antes de diez años, y la suprimió.
+- **Art. 34 (Lean + cotejo):** «se encuentre» desde 1860 pasa a «se encuentren» en el
+  Boletín Oficial del 23-ago-1994 y en la Ley 24.430, aunque la Ley 24.309 (art. 7,
+  cargado como `statute`) prohibía «modificación alguna» en las Declaraciones, Derechos y
+  Garantías. Según el cotejo, es el único cambio de palabras de 1994 en los arts. 1 a 35.
+- **Art. 31 (Lean + cotejo):** el manuscrito de 1853 dice «conformarse a ellas»; el
+  texto concordado de 1860 y la Ley 24.430, «a ella»; el Boletín Oficial de 1994 vuelve a
+  imprimir «ellas».
+- **Arts. 4, 16, 18, 31 y 33 (Lean + cotejo):** el texto concordado de 1860 trae cambios
+  que no pide ninguna de las 22 reformas del Códice: el año «1866» en letras,
+  «consideración» → «condición», «abolidas» → «abolidos», «ellas» → «ella» y
+  «entendidas» → «entendidos».
+- **Art. 30 (Lean + cotejo):** la reforma de 1860 se hizo mientras regía la cláusula de
+  1853 que la impedía antes de diez años, y la suprimió.
 - **Arts. 44 y 45 de hoy (lectura):** en 1994 agregaron «la ciudad de Buenos Aires» sin
   figurar en las listas de artículos habilitados de la Ley 24.309.

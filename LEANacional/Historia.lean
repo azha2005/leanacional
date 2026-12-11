@@ -27,8 +27,9 @@ namespace Carta
 /-! ## 1860: cambios del texto concordado que ninguna reforma del Códice pide
 
 El Códice del 23 de septiembre enumera 22 reformas. El texto concordado dos
-días después trae, además del cambio de «Confederación» por «Nación», tres
-palabras distintas en artículos que el Códice no toca o toca en otra parte. -/
+días después trae, además del cambio de «Confederación» por «Nación» y de la
+renumeración, cinco palabras distintas que el Códice no pide: arts. 4 (el año en
+letras), 16, 18, 31 y 33. -/
 
 /-- Art. 16: «consideración» (manuscrito de 1853 y transcripción de Ravignani)
 pasa a «condición» (Registro Nacional, edición de 1898). El Códice no menciona el art. 16. -/
@@ -75,12 +76,13 @@ theorem a6_intervencion :
     a6.speaks 18600923 law!"para garantir la forma republicana de gobierno, o repeler invasiones exteriores" = true := by
   decide +kernel
 
-/-- Art. 4: los derechos de exportación «hasta 1866», con el número de inciso que puso
-la concordancia (el Códice decía art. 64), y su supresión el 12 de septiembre de 1866. -/
+/-- Art. 4: los derechos de exportación «hasta 1866». El Códice lo escribe con cifras y
+remite al art. 64; el texto concordado pone el año en letras y el número de inciso de la
+nueva numeración (67). La reforma del 12 de septiembre de 1866 lo suprime. -/
 theorem a4_exportacion :
     a4.speaks 18600923 law!"hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 64" = true ∧
-    a4.speaks 18600925 law!"hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 67" = true ∧
-    a4.speaks 18660912 law!"hasta 1866" = false := by
+    a4.speaks 18600925 law!"hasta mil ochocientos sesenta y seis, con arreglo a lo estatuido en el inciso 1º del artículo 67" = true ∧
+    a4.speaks 18660912 law!"hasta mil" = false := by
   decide +kernel
 
 /-- El preámbulo: «Confederación Argentina» hasta el texto concordado de 1860. -/
@@ -89,8 +91,9 @@ theorem preambulo_confederacion :
     preambulo.speaks 18600925 law!"Confederación" = false := by
   decide +kernel
 
-/-- Después de 1860 la Primera Parte de 1853 solo cambió en tres lugares: el art. 4
-(1866), el 14 bis (1957) y el art. 34 (1994). -/
+/-- En el modelo, después de 1860 la Primera Parte de 1853 cambia solo en el art. 4 (1866),
+el 14 bis (1957) y el art. 34 (1994). Lean comprueba lo que dicen los datos; que no haya
+otros cambios en las fuentes lo respalda el cotejo de `docs/HISTORIA.md`, no esta prueba. -/
 theorem despues_de_1860 :
     (primeraParte.filter (fun a => a.edits.any (fun e => decide (18600925 < e.day) && decide (e.day ≤ 19940823))
       && !(a.edits.any (fun e => decide (e.day ≥ 19940824))))).map (·.id) = ["4", "14bis", "34"] := by
@@ -105,9 +108,10 @@ statute ley24309_art7 "Ley 24.309, art. 7" at 19931229
 cite ley24309_sin_modificacion : ley24309_art7 at 19931229 says "no podrá introducir modificación alguna a las Declaraciones, Derechos y Garantías"
 
 /-- Art. 34: «se encuentre» desde 1860 hasta la publicación de agosto de 1994; desde
-entonces «se encuentren». Es el único cambio de palabras de 1994 en los arts. 1 a 35.
-Quién lo hizo no consta: se registra como diferencia de edición (`Source.print`) del
-Boletín Oficial N.º 27.959, que la Ley 24.430 repitió. -/
+entonces «se encuentren». Lean comprueba las palabras en cada fecha. Que sea el único
+cambio de palabras de 1994 en los arts. 1 a 35 sale del cotejo (`tools/silenciosos.py` y
+las imágenes del Boletín). Que se registre como diferencia de edición (`Source.print`)
+es una decisión del modelo: no consta si lo cambió la Convención o la imprenta. -/
 theorem a34_encuentren :
     a34.speaks 18600923 law!"en que accidentalmente se encuentre." = true ∧
     a34.speaks 19940822 law!"en que accidentalmente se encuentre." = true ∧
@@ -115,11 +119,13 @@ theorem a34_encuentren :
     a34.edits.getLast?.map (·.source) = some .print := by
   decide +kernel
 
-/-! ## 1994: una errata del Boletín Oficial que la Ley 24.430 corrigió
+/-! ## Art. 31: «ellas» en 1853 y en el Boletín de 1994, «ella» en 1860 y en la Ley 24.430
 
-El suplemento del 23-ago-1994 imprime en el art. 31 «obligadas a conformarse a
-ellas». La Ley 24.430, los textos de 1853, 1860, 1898 y 1992 y hoy dicen «a ella».
-Se carga el párrafo del Boletín (leído de la imagen, p. 2) como testigo. -/
+El manuscrito de 1853 dice «obligadas a conformarse a ellas» (también la transcripción de
+Ravignani); el texto concordado de 1860 (Registro Nacional y edición de 1898), la edición
+del Congreso de 1992 y la Ley 24.430 dicen «a ella». El suplemento del Boletín Oficial del
+23-ago-1994 vuelve a imprimir «ellas». Se carga el párrafo del Boletín (leído de la imagen,
+p. 2) como testigo; el texto legal sigue el de la Ley 24.430. -/
 
 statute bo27959_art31 "Boletín Oficial N.º 27.959, art. 31" at 19940823
   source "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/reforma_constitucional/documentos/Boletin_Oficial_n27959.pdf" page 2 sha "5c64442b40ddeec1b5d4525a996d248fbf0082d085c17383516a5218f2864581"
@@ -128,7 +134,8 @@ statute bo27959_art31 "Boletín Oficial N.º 27.959, art. 31" at 19940823
 theorem a31_ellas_ella :
     bo27959_art31.speaks 19940823 law!"obligadas a conformarse a ellas," = true ∧
     a31.speaks 20261210 law!"obligadas a conformarse a ella," = true ∧
-    a31.speaks 18530501 law!"obligadas a conformarse a ella," = true := by
+    a31.speaks 18530501 law!"obligadas a conformarse a ellas," = true ∧
+    a31.speaks 18600925 law!"obligadas a conformarse a ella," = true := by
   decide +kernel
 
 end Carta

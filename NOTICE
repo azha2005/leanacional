@@ -30,3 +30,10 @@ mutaciones. El aviso original de chiLEAN está en docs/NOTICE_chiLEAN.
 
 chiLEAN, a su vez, sigue el diseño de Leanvidhan,
 https://github.com/Kuberwastaken/leanvidhan, Licencia Apache 2.0.
+
+Fase 2: el texto de 1853 y 1860 en la ortografía de hoy se cotejó con la
+transcripción de Wikisource («Constitución de la Nación Argentina (1853)», «(1860)»,
+«(1957)»; CC BY-SA 4.0) y, sobre todo, con las imágenes de los originales listados en
+docs/HISTORIA.md. Las palabras que solo existieron antes de 1860 siguen la grafía
+moderna de Wikisource. Los facsímiles y las ediciones (Ravignani, Registro Nacional,
+HCDN, Boletín Oficial) no se copian al repositorio: solo sus referencias y hashes.

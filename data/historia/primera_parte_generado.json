@@ -102,11 +102,24 @@
    },
    {
     "art": "4",
+    "inst": "concordancia1860",
+    "sec": "texto concordado (el Códice dice «hasta 1866»)",
+    "antes": "hasta ",
+    "viejo": "1866",
+    "nuevo": "mil ochocientos sesenta y seis",
+    "testigos": "Códice: Registro n.º 5208 y edición de 1898 «hasta 1866»; texto concordado: Registro n.º 5209 (p. 335) y edición de 1898 (p. 629) «hasta mil ochocientos sesenta y seis». Inciso: «primero» (Registro) / «1.º» (1898); se deja «1º».",
+    "dia": 18600925,
+    "fuente": "convencion 1860",
+    "pos": 176
+   },
+   {
+    "art": "4",
     "inst": "reforma1866",
     "sec": "primero",
     "antes": "importación y exportación",
-    "viejo": ", hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 67,",
+    "viejo": ", hasta mil ochocientos sesenta y seis, con arreglo a lo estatuido en el inciso 1º del artículo 67,",
     "nuevo": ",",
+    "testigos": "Registro Nacional n.º 6680 (la reforma cita «hasta 1866», con cifras; el texto que suprime decía «hasta mil ochocientos sesenta y seis»)",
     "dia": 18660912,
     "fuente": "convencion 1866",
     "pos": 168
@@ -632,7 +645,7 @@
    "fuente": "convencion 1853",
    "dia": 18530501,
    "sec": "",
-   "texto": "Artículo 31.- Esta Constitución, las leyes de la Confederación que en su consecuencia se dicten por el Congreso y los tratados con las potencias extranjeras son la ley suprema de la Nación; y las autoridades de cada provincia están obligadas a conformarse a ella, no obstante cualquiera disposición en contrario que contengan las leyes o constituciones provinciales."
+   "texto": "Artículo 31.- Esta Constitución, las leyes de la Confederación que en su consecuencia se dicten por el Congreso y los tratados con las potencias extranjeras son la ley suprema de la Nación; y las autoridades de cada provincia están obligadas a conformarse a ellas, no obstante cualquiera disposición en contrario que contengan las leyes o constituciones provinciales."
   },
   "ediciones": [
    {
@@ -644,7 +657,19 @@
     "nuevo": ", salvo para la provincia de Buenos Aires, los tratados ratificados después del Pacto de 11 de noviembre de 1859.",
     "dia": 18600923,
     "fuente": "convencion 1860",
-    "pos": 371
+    "pos": 372
+   },
+   {
+    "art": "31",
+    "inst": "concordancia1860",
+    "sec": "texto concordado",
+    "antes": "obligadas a conformarse a ",
+    "viejo": "ellas",
+    "nuevo": "ella",
+    "testigos": "1853: manuscrito (HCDN, Textos 1853, p. 6) y transcripción de Ravignani (p. 802) «ellas»; 1860: Registro n.º 5209 (p. 336) y edición de 1898 (p. 632) «á ella»; Imprenta del Congreso 1992 y Ley 24.430 «a ella». El Boletín Oficial 27.959 vuelve a imprimir «ellas».",
+    "dia": 18600925,
+    "fuente": "convencion 1860",
+    "pos": 263
    },
    {
     "art": "31",

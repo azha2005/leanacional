@@ -46,11 +46,11 @@ def countIn (as : List Article) (f : Article → Nat) : Nat :=
 
 def count (f : Article → Nat) : Nat := countIn constitution f
 
-/-- 611 mutantes: tres por cada alta (quitarla, aplicarla dos veces, cambiar su primera letra),
+/-- 621 mutantes: tres por cada alta (quitarla, aplicarla dos veces, cambiar su primera letra),
 cinco por cada cambio fechado (además, correr el corte un byte y cambiar la primera letra de lo
 que quita) y uno menos si el cambio no pone nada (las dos supresiones de «confederada(s)» en 1860)
 o no quita nada (el agregado al art. 77). -/
-theorem how_many : count (fun a => (mutants a).length) = 611 := by decide +kernel
+theorem how_many : count (fun a => (mutants a).length) = 621 := by decide +kernel
 
 /-- No sobrevive ninguno. -/
 theorem none_survive : count (fun a => (survivors a).length) = 0 := by decide +kernel

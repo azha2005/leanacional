@@ -84,8 +84,9 @@
    "inst": "reforma1866",
    "sec": "primero",
    "antes": "importación y exportación",
-   "viejo": ", hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 67,",
-   "nuevo": ","
+   "viejo": ", hasta mil ochocientos sesenta y seis, con arreglo a lo estatuido en el inciso 1º del artículo 67,",
+   "nuevo": ",",
+   "testigos": "Registro Nacional n.º 6680 (la reforma cita «hasta 1866», con cifras; el texto que suprime decía «hasta mil ochocientos sesenta y seis»)"
   },
   {
    "art": "5",
@@ -178,6 +179,24 @@
    "viejo": "entendidas",
    "nuevo": "entendidos",
    "testigos": "Códice: Registro Nacional n.º 5208 y edición oficial de 1898 (p. 626) «entendidas»; texto concordado: Registro n.º 5209 (p. 336), edición de 1898 (p. 632) e Imprenta del Congreso 1992 «entendidos»"
+  },
+  {
+   "art": "4",
+   "inst": "concordancia1860",
+   "sec": "texto concordado (el Códice dice «hasta 1866»)",
+   "antes": "hasta ",
+   "viejo": "1866",
+   "nuevo": "mil ochocientos sesenta y seis",
+   "testigos": "Códice: Registro n.º 5208 y edición de 1898 «hasta 1866»; texto concordado: Registro n.º 5209 (p. 335) y edición de 1898 (p. 629) «hasta mil ochocientos sesenta y seis». Inciso: «primero» (Registro) / «1.º» (1898); se deja «1º»."
+  },
+  {
+   "art": "31",
+   "inst": "concordancia1860",
+   "sec": "texto concordado",
+   "antes": "obligadas a conformarse a ",
+   "viejo": "ellas",
+   "nuevo": "ella",
+   "testigos": "1853: manuscrito (HCDN, Textos 1853, p. 6) y transcripción de Ravignani (p. 802) «ellas»; 1860: Registro n.º 5209 (p. 336) y edición de 1898 (p. 632) «á ella»; Imprenta del Congreso 1992 y Ley 24.430 «a ella». El Boletín Oficial 27.959 vuelve a imprimir «ellas»."
   }
  ],
  "testigos_resueltos": [
@@ -215,6 +234,13 @@
    "dice": "entendidos",
    "original": "entendidas",
    "imagen": "esperado: lo creado se coteja con el Códice («entendidas», Registro n.º 5208 y edición de 1898) y el testigo trae el texto concordado"
+  },
+  {
+   "art": "31",
+   "testigo": "Wikisource 1853",
+   "dice": "ella",
+   "original": "ellas",
+   "imagen": "manuscrito (HCDN p. 6) y transcripción de Ravignani p. 802"
   }
  ],
  "dudas": [
@@ -228,7 +254,15 @@
   },
   {
    "art": "14bis",
-   "nota": "Fecha de sanción 24-oct-1957 tomada de Wikisource; falta fuente primaria (debates de 1957 y Boletín Oficial)."
+   "nota": "Fecha (24-oct-1957) y texto del 14 bis: la fecha sale de Wikisource y el texto se cotejó solo con el OCR de la Imprenta del Congreso 1992, Wikisource y el Boletín Oficial de 1994 (imagen). Faltan los debates de 1957 (el PDF de la HCDN da 404) y el número del Boletín Oficial de 1957."
+  },
+  {
+   "art": "27",
+   "nota": "La transcripción de Ravignani (p. 800) dice «principios de derecho público establecido»; en el manuscrito (HCDN p. 5) se lee «establecidos», con la misma s final que «principios» y «los», y así lo traen las dos impresiones de 1860 y hoy. No se modela cambio."
+  },
+  {
+   "art": "4",
+   "nota": "La transcripción de Ravignani (p. 794) dice «el Congreso y General, delos empréstitos»; el manuscrito dice «el Congreso General, y delos empréstitos». Errata de Ravignani."
   }
  ]
 }

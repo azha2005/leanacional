@@ -56,7 +56,8 @@ def a4 : Article where
     ⟨.convencion 1853, "", 18530501, .create law!"Artículo 4º.- El Gobierno federal provee a los gastos de la Nación con los fondos del Tesoro nacional formado del producto de derechos de importación y exportación de las Aduanas; del de la venta o locación de tierras de propiedad nacional, de la renta de Correos, de las demás contribuciones que equitativa y proporcionalmente a la población imponga el Congreso General, y de los empréstitos y operaciones de crédito que decrete el mismo Congreso para urgencias de la Nación, o para empresas de utilidad nacional."⟩,
     ⟨.convencion 1860, "reforma 2ª", 18600923, .splice 168 law!" de las Aduanas;" law!", hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 64,"⟩,
     ⟨.convencion 1860, "numeración", 18600925, .splice 240 law!"64" law!"67"⟩,
-    ⟨.convencion 1866, "primero", 18660912, .splice 168 law!", hasta 1866, con arreglo a lo estatuido en el inciso 1º del artículo 67," law!","⟩]
+    ⟨.convencion 1860, "texto concordado (el Códice dice «hasta 1866»)", 18600925, .splice 176 law!"1866" law!"mil ochocientos sesenta y seis"⟩,
+    ⟨.convencion 1866, "primero", 18660912, .splice 168 law!", hasta mil ochocientos sesenta y seis, con arreglo a lo estatuido en el inciso 1º del artículo 67," law!","⟩]
   today := some law!"Artículo 4º.- El Gobierno federal provee a los gastos de la Nación con los fondos del Tesoro nacional formado del producto de derechos de importación y exportación, del de la venta o locación de tierras de propiedad nacional, de la renta de Correos, de las demás contribuciones que equitativa y proporcionalmente a la población imponga el Congreso General, y de los empréstitos y operaciones de crédito que decrete el mismo Congreso para urgencias de la Nación, o para empresas de utilidad nacional."
 
 def a5 : Article where
@@ -331,8 +332,9 @@ def a31 : Article where
   chapter := "PrimeraParte"
   adopted := none
   edits := [
-    ⟨.convencion 1853, "", 18530501, .create law!"Artículo 31.- Esta Constitución, las leyes de la Confederación que en su consecuencia se dicten por el Congreso y los tratados con las potencias extranjeras son la ley suprema de la Nación; y las autoridades de cada provincia están obligadas a conformarse a ella, no obstante cualquiera disposición en contrario que contengan las leyes o constituciones provinciales."⟩,
-    ⟨.convencion 1860, "reforma 9ª", 18600923, .splice 371 law!"." law!", salvo para la provincia de Buenos Aires, los tratados ratificados después del Pacto de 11 de noviembre de 1859."⟩,
+    ⟨.convencion 1853, "", 18530501, .create law!"Artículo 31.- Esta Constitución, las leyes de la Confederación que en su consecuencia se dicten por el Congreso y los tratados con las potencias extranjeras son la ley suprema de la Nación; y las autoridades de cada provincia están obligadas a conformarse a ellas, no obstante cualquiera disposición en contrario que contengan las leyes o constituciones provinciales."⟩,
+    ⟨.convencion 1860, "reforma 9ª", 18600923, .splice 372 law!"." law!", salvo para la provincia de Buenos Aires, los tratados ratificados después del Pacto de 11 de noviembre de 1859."⟩,
+    ⟨.convencion 1860, "texto concordado", 18600925, .splice 263 law!"ellas" law!"ella"⟩,
     ⟨.convencion 1860, "texto concordado", 18600925, .splice 51 law!"Confederación" law!"Nación"⟩]
   today := some law!"Artículo 31.- Esta Constitución, las leyes de la Nación que en su consecuencia se dicten por el Congreso y los tratados con las potencias extranjeras son la ley suprema de la Nación; y las autoridades de cada provincia están obligadas a conformarse a ella, no obstante cualquiera disposición en contrario que contengan las leyes o constituciones provinciales, salvo para la provincia de Buenos Aires, los tratados ratificados después del Pacto de 11 de noviembre de 1859."
 

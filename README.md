@@ -51,8 +51,8 @@ Sin Mathlib, sin `sorry`, sin `native_decide`, sin axiomas propios
 (`bash tools/audit.sh`).
 
 En la fase 1 casi todos los cambios eran altas, así que la reproducción y las
-mutaciones controlaban poco; con la historia de la Primera Parte ya hay 33
-cambios fechados y 611 mutantes, ninguno aceptado. Lo que más pesa siguen siendo las citas, los modelos de
+mutaciones controlaban poco; con la historia de la Primera Parte ya hay 35
+cambios fechados y 621 mutantes, ninguno aceptado. Lo que más pesa siguen siendo las citas, los modelos de
 `LEANacional/Cases` y el control de `tools/parse.py`, que falla si entre el HTML y
 las disposiciones se pierde un solo carácter.
 
@@ -93,9 +93,9 @@ bash tools/audit.sh
   oficial de enero de 1995; el párrafo del art. 77, el 10-ene-1995.
 - **Fase 2 (en curso, rama `fase2`)**: la historia desde 1853, cotejada en las
   imágenes de los originales. Ya está el piloto: el preámbulo, los arts. 1 a 35 y
-  el 14 bis nacen en 1853, 1860 o 1957 y llevan 33 cambios fechados (Códice de
+  el 14 bis nacen en 1853, 1860 o 1957 y llevan 35 cambios fechados (Códice de
   1860, texto concordado de 1860, reforma de 1866 y la diferencia del art. 34 en
-  1994). Método, testigos y hallazgos en `docs/HISTORIA.md`; fuentes en
+  1994), cotejados en las imágenes de los originales. Método, testigos y hallazgos en `docs/HISTORIA.md`; fuentes en
   `docs/FUENTES_HISTORIA.md`. Falta la Segunda Parte (con la renumeración de 1860
   y de 1994), 1898 y 1957 completos, y la capa 1949-1956.
 
