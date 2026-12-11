@@ -92,12 +92,24 @@ foreach ($a in $archivos) {
     if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force }
 
     $pendientes += , @($nombre, $url)
-    if (-not $SinNavegador) {
-        Write-Host "navegador   $nombre (el sitio cortó la descarga directa)"
-        Start-Process $url
-        Start-Sleep -Seconds 2
+    Write-Host "falta       $nombre (el sitio cortó la descarga directa)"
+}
+
+# Lo que falta se abre de una vez en el Chrome de siempre (visible, con tu perfil).
+# Con «Descargar los PDF» activado en Chrome, bajan solos a Descargas.
+if ($pendientes.Count -gt 0 -and -not $SinNavegador) {
+    $chrome = @(
+        (Join-Path $env:ProgramFiles 'Google\Chrome\Application\chrome.exe'),
+        (Join-Path ${env:ProgramFiles(x86)} 'Google\Chrome\Application\chrome.exe'),
+        (Join-Path $env:LOCALAPPDATA 'Google\Chrome\Application\chrome.exe')
+    ) | Where-Object { $_ -and (Test-Path -LiteralPath $_) } | Select-Object -First 1
+    $urls = $pendientes | ForEach-Object { $_[1] }
+    if ($chrome) {
+        Write-Host "Abriendo $($urls.Count) enlaces en Chrome"
+        Start-Process -FilePath $chrome -ArgumentList $urls
     } else {
-        Write-Host "falta       $nombre"
+        Write-Host "No encontré Chrome: abro los enlaces en el navegador predeterminado"
+        foreach ($u in $urls) { Start-Process $u; Start-Sleep -Seconds 2 }
     }
 }
 
